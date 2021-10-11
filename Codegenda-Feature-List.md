@@ -27,3 +27,12 @@ Codegenda, a Remember The Milk clone, is a website for coders to map out and vie
 * Coders can search for their current or past projects or tasks.
 * Coders can search by due date, completion date, and language.
 
+## 6. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
