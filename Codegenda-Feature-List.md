@@ -10,7 +10,8 @@ Codegenda, a Remember The Milk clone, is a website for coders to map out and vie
 ## 2. Hosting on Heroku
 
 ## 3. Projects
-* Projects will have a detailed description that showcase the project's timeframe, the coder's specific role, and what the project is about. 
+* Projects will have a detailed description that showcase the project's timeframe, the coder's specific role, and what the project is about.
+* Projects will show total number of tasks and number of completed tasks.  
 * Logged in coders can create, edit, or delete projects for themselves.
 * Logged in coders can add, edit or delete tasks to projects. 
 * Logged in coders can mark projects complete or add priority to them. 
