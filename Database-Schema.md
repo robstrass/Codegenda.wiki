@@ -33,7 +33,7 @@
 | updated-at | datetime | not null |
 
 * `userid` references `users` table
-* `projectId` references `project` table
+* `projectId` references `projects` table
 
 # `notes`
 | column name | data type | details |
