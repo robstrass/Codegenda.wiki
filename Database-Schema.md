@@ -19,7 +19,7 @@
 | created_at | datetime | not null |
 | updated-at | datetime | not null |
 
-* `userid` references `users` table
+* `userId` references `users` table
 
 # `tasks`
 | column name | data type | details |
@@ -32,7 +32,7 @@
 | created_at | datetime | not null |
 | updated-at | datetime | not null |
 
-* `userid` references `users` table
+* `userId` references `users` table
 * `projectId` references `projects` table
 
 # `notes`
