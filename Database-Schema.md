@@ -47,4 +47,4 @@
 
 * `taskId` references `tasks` table
 
-![Schema Picture](https://ibb.co/yRF78w6)
+![Schema Picture](https://i.ibb.co/263HjDv/Untitled.png)
