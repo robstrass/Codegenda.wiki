@@ -24,7 +24,8 @@
 
 ## Viewing Projects and Tasks
 
-* As a logged in user, I can view my current projects and tasks so that I can view any notes and their deadlines. 
+* As a logged in user, I can view my current projects and tasks so that I can stay on top of deadlines.
+* As a logged in user, I can view the notes for a task so I can execute actions related to the task.
 
 ## Updating Projects and Tasks
 
