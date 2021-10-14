@@ -49,4 +49,4 @@
 
 * `taskId` references `tasks` table
 
-![Schema Picture](https://i.ibb.co/263HjDv/Untitled.png)
+![Schema Picture](https://i.ibb.co/GFCcBqW/Codegenda.png)
