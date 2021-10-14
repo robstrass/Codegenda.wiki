@@ -32,6 +32,7 @@
 | userId | integer | not null, foreign key | 
 | projectId | integer | not null, foreign key | 
 |dueDate| integer | |
+|language| string| |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
