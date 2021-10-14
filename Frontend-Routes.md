@@ -3,34 +3,40 @@
 ### **Log in page**
 
 This page displays a log in form
-* GET /login
-* POST /login
+* `GET /login`
+* `POST /login`
 
 ## `/signup`
 This page displays a signup form
 
 ### **Sign up page**
-* GET /signup
-* POST /signup
+* `GET /signup`
+* `POST /signup`
 
 ## `/`
 This page displays the homepage, as well as a navigation bar with login/signup or demo user buttons. 
 
-* GET /
+* `GET /`
 
 ## `/user/:id`
 This page displays the users projects as well as a navigation bar with a logout button and a search future. Each project will have an edit and delete button. In the projects section, there's also an ability to create new projects and to list your projects in a certain order.
 
-* GET /user/:id
+* `GET /user/:id`
+
+## `/projects`
+This page is how a user will create a new project.
+
+* `POST /projects`
 
 ## `/projects/:id`
-This page displays the users project as well as all the tasks for that project. In this page you can add new tasks to your project, edit or delete them. You can also set the turn-in date and have the "order-by: due date and language" for the tasks.
+This page displays the user's project as well as all the tasks for that project. In this page you can edit or delete your project. You can also add, edit or delete tasks for the project. You can also set the turn-in date and have the "order-by: due date and language" for the tasks.
 
 * `GET /projects/:id`
-* `POST /projects/:id/new`
 * `DELETE /projects/:id`
-* `POST /projects/:id/edit`
-* `POST /projects/:id/newTask`
+* `PUT /projects/:id`
+* `POST /projects/:id/tasks`
+* `DELETE /projects/:id/tasks/:id`
+
 
 ## `/tasks/:id`
 This page displays the tasks for a certain project. In this page you can add notes to a task, edit and delete them.
