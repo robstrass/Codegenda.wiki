@@ -32,8 +32,8 @@ This page is how a user will create a new project.
 This page displays the user's project as well as all the tasks for that project. In this page you can edit or delete your project. You can also add, edit or delete tasks for the project. You can also set the turn-in date and have the "order-by: due date and language" for the tasks.
 
 * `GET /projects/:id`
-* `DELETE /projects/:id`
-* `PUT /projects/:id`
+* `POST /projects/:id/delete`
+* `POST /projects/:id/edit`
 * `POST /projects/:id/tasks`
 
 
@@ -41,8 +41,8 @@ This page displays the user's project as well as all the tasks for that project.
 This page displays the tasks for a certain project. In this page you can edit or delete tasks. You can also add notes to the task.
 
 * `GET /tasks/:id` 
-* `PUT /tasks/:id`
-* `DELETE /tasks/:id`
+* `POST /tasks/:id/edit`
+* `POST /tasks/:id/delete`
 * `POST /tasks/:id/notes`
 
 
@@ -50,5 +50,5 @@ This page displays the tasks for a certain project. In this page you can edit or
 This page displays the notes for a certain task. In this page you can edit and delete a task.
 
 * `GET /notes/:id`
-* `PUT /notes/:id
-* `DELETE /notes/:id
+* `POST /notes/:id/edit`
+* `POST /notes/:id/delete`
