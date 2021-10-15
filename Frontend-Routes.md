@@ -35,21 +35,20 @@ This page displays the user's project as well as all the tasks for that project.
 * `DELETE /projects/:id`
 * `PUT /projects/:id`
 * `POST /projects/:id/tasks`
-* `DELETE /projects/:id/tasks/:id`
 
 
 ## `/tasks/:id`
-This page displays the tasks for a certain project. In this page you can add notes to a task, edit and delete them.
+This page displays the tasks for a certain project. In this page you can edit or delete tasks. You can also add notes to the task.
 
 * `GET /tasks/:id` 
-* `POST /tasks/:id/edit`
+* `PUT /tasks/:id`
 * `DELETE /tasks/:id`
-* `POST /tasks/`
-* `POST /tasks/`
+* `POST /tasks/:id/notes`
+
 
 ## `/notes/:id`
 This page displays the notes for a certain task. In this page you can edit and delete a task.
 
 * `GET /notes/:id`
-* `POST /notes/:id/edit
+* `PUT /notes/:id
 * `DELETE /notes/:id
