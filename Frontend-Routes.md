@@ -13,10 +13,10 @@ This page displays a signup form
 * `GET /signup`
 * `POST /signup`
 
-## `/`
+## `/home`
 This page displays the homepage, as well as a navigation bar with login/signup or demo user buttons. 
 
-* `GET /`
+* `GET /home`
 
 ## `/user/:id`
 This page displays the users projects as well as a navigation bar with a logout button and a search future. Each project will have an edit and delete button. In the projects section, there's also an ability to create new projects and to list your projects in a certain order.
