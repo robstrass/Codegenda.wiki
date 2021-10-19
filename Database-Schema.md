@@ -17,7 +17,7 @@
 | name | string | not null |
 | content | text | not null |
 | userId | integer | not null, foreign Key |
-| dueDate| integer | |
+| dueDate| date | |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
@@ -31,7 +31,7 @@
 | content | text | not null |
 | userId | integer | not null, foreign key | 
 | projectId | integer | not null, foreign key | 
-|dueDate| integer | |
+|dueDate| date | |
 |language| string| |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
