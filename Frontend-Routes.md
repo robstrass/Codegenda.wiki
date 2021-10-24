@@ -31,8 +31,8 @@ This page is how a user will create a new project.
 ## `/projects/:id`
 This page displays the user's project as well as all the tasks for that project. In this page you can edit or delete your project. You can also add, edit or delete tasks for the project. You can also set the turn-in date and have the "order-by: due date and language" for the tasks.
 
-* `GET /projects`
-* `POST /projects`
+* `GET /projects/:id`
+* `POST /projects/:id`
 
 
 ## `/tasks/:projectId`
